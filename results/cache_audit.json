@@ -1,0 +1,182 @@
+[
+  {
+    "stage": "census_p5_n5_id45",
+    "source_sha256": "225fa911da84f42a9700f3a175dbbf294cfaffadc037d7d8d5fb31469b3ad1e7",
+    "cache_key": "0207c663c4781e00df0ce1147db1471e3f4d8f1543b09057ee4047ff38d05d92",
+    "seconds": 23.942042589187622
+  },
+  {
+    "stage": "census_p5_n6_id38",
+    "source_sha256": "2052f5c1c6b2578de4f11f404e6c35564a5bea11432213a5fd23b8ceae0f5077",
+    "cache_key": "0f3c87521c7debeaa055868ea11c0fbb11443c4519ee1822791b7c5d7e01fee9",
+    "seconds": 15.635572671890259
+  },
+  {
+    "stage": "census_p3_n6_id501",
+    "source_sha256": "5a9ee4e2a58fca10dbdfbf94ebfe42652a1d094102e683a8389053fd2f46e850",
+    "cache_key": "1eb510b902d92fc8d0442fa58a8188e5cce9b540b9c9b095b78b7bfc4b7cda09",
+    "seconds": 6.161684513092041
+  },
+  {
+    "stage": "named",
+    "source_sha256": "709736140941941da001bb5c02738440d7be7b4ffcd55cf92d08e58013637865",
+    "cache_key": "30cf1458bfdc3f7efbe14a3987c934b5835b42bba12d3362d0990cd5ee8eaaa5",
+    "seconds": 49.14829063415527
+  },
+  {
+    "stage": "census_p3_n6_id498",
+    "source_sha256": "98424132732b07c5dda6b7a0016295944e3e7c01723a4b88e11f54b4fe031f3a",
+    "cache_key": "31d9b665bc547262f32d3434965ddd5dcaf1ab31786e1e5fc10204a552f56d54",
+    "seconds": 6.252841949462891
+  },
+  {
+    "stage": "ids",
+    "source_sha256": "1713b5df220a0b57b1b4dc8a5a0ef61006b294a99b8ef1d7af85b85bfd270807",
+    "cache_key": "39fe101e677c20e11cac7ab6b888b95a336289920f045d461c93df980326974b",
+    "seconds": 3.0437488555908203
+  },
+  {
+    "stage": "n7",
+    "source_sha256": "2b431524ee23c66c06eceb2d190e89dce0a46b52db408a822878a88a0ed042fa",
+    "cache_key": "401cbacee5d7fff15d64834377059bbeed7bbdaf47486fe3b60b23d110998aee",
+    "seconds": 31.059327363967896
+  },
+  {
+    "stage": "census_p3_n3_id3",
+    "source_sha256": "548649c652e4d6ad62c3e588c196bfe3b103d48974bf2a9af424724c2f9248a3",
+    "cache_key": "4786de911fed39da58d15465743848a3c8c353cc6e39b8e7b91e99d2227c8ab0",
+    "seconds": 2.059598445892334
+  },
+  {
+    "stage": "census_p3_n6_id469",
+    "source_sha256": "bdeed50d1ee726f2ef1730f59e943d07913e87d3eba0eb56da8c092d02e95493",
+    "cache_key": "507fb123208c7f61ad93db4893d96edc5fed3d90473846252fbe7f391501d46d",
+    "seconds": 8.226301193237305
+  },
+  {
+    "stage": "sampling",
+    "source_sha256": "1e82491e343ab3ca6405c84cb9724a8960d028bf83640a41aebce1b98625c068",
+    "cache_key": "5b2f407dc15f025492c8e2b5f9d498859b17c1cdbb24ec27a86438fff4585fa5",
+    "seconds": 359.6091194152832
+  },
+  {
+    "stage": "census_p5_n4_id12",
+    "source_sha256": "23b34e879aee8e47fa4602baeb8e06a4f3baedd4f15546d4fef040f14eb3fd60",
+    "cache_key": "620c8f8413952434e552519a50901ff3639b56eecc188a47bf34359d74687cb1",
+    "seconds": 2.604140043258667
+  },
+  {
+    "stage": "census_p3_n6_id122",
+    "source_sha256": "8a7d414fa9c43adfba3d9b34152b9c718d0ad7d49b644186b471031e72b147d6",
+    "cache_key": "632355e9124b6ea75333a43756cf4d7245252901fff121f5b3d3303547a2ade8",
+    "seconds": 5.602973222732544
+  },
+  {
+    "stage": "aut_lazard",
+    "source_sha256": "4d7ec5b0ad2bd2718148c8ca31433b91b3103f42a887b4d4051093c7f9331a0c",
+    "cache_key": "6aab4e9030ec6d0b1258dc8346a8404dd0adea62b457072a2ca8907498ac7d26",
+    "seconds": 88.10618782043457
+  },
+  {
+    "stage": "census_p5_n6_id240",
+    "source_sha256": "fc5fe7d0634e32df2f66b24086f8871d06896b48d4eb6d5b58955e22e135609d",
+    "cache_key": "7285a3631efc4dc79ebee7e2ab92cb8d4b88f7baf479a9d209d9552990989fb3",
+    "seconds": 16.38991093635559
+  },
+  {
+    "stage": "census_p5_n6_id220",
+    "source_sha256": "a2ff54d8e772c8856d1dc812383459b78153047dbb8ba9a586bb6017efffda30",
+    "cache_key": "729384cba378a06137567a453bce40970296e8ba303e5b368c36c7778572dfe8",
+    "seconds": 2.271949529647827
+  },
+  {
+    "stage": "census_p5_n5_id75",
+    "source_sha256": "0a811b2b88e5d49690bc3fc2f6af762e4cec741a418aa6149330978409934583",
+    "cache_key": "74ae0e9867a8d21e820324cea720a614bad9cdd6487214d87d307aee8da258cd",
+    "seconds": 18.27454423904419
+  },
+  {
+    "stage": "census_p3_n5_id62",
+    "source_sha256": "b48090bada971bcdf4f24b143aa3edb85de9ad42f49c4041c788f2ae06e78fd8",
+    "cache_key": "797fa8a8e28ad68de181c273bea8592b8fb52987d492876c35329c3c18cb5cb5",
+    "seconds": 2.6681318283081055
+  },
+  {
+    "stage": "census_p3_n4_id12",
+    "source_sha256": "0f9920195f6993c08e841374e259e2db940c9d07eb45f6bdf393ae55100883b8",
+    "cache_key": "87b8a7791140cb8f98e8d756ccd5aff0c9ab27cf556c6433074bad8ddfd9d1f1",
+    "seconds": 2.1770448684692383
+  },
+  {
+    "stage": "census_p3_n6_id440",
+    "source_sha256": "44abd21669824a4863cbd5caee3f4685e2e448206d3782af85c9361c8fc12017",
+    "cache_key": "88d4aafbbb2308dd8296384b1b8c72a043d3bfd185b0bececc55f9511db0bd4f",
+    "seconds": 5.742602109909058
+  },
+  {
+    "stage": "census_p3_n5_id65",
+    "source_sha256": "76d47f57adbbc34e0439e875fcebbd47e1fd3b21c6f3e08490c024308be234b5",
+    "cache_key": "a03381233a878941943945ef8e93ccac05b446f3cff75cd2d38d1f6dcfa5c54a",
+    "seconds": 2.620584487915039
+  },
+  {
+    "stage": "orbits",
+    "source_sha256": "3bb2a133997d35d3e988e51933531655a6c7cb82e647661a6f5dd4bc67e38bc0",
+    "cache_key": "a211481962b29e21da386490378599ff29f4b67058f8c48a0aced08b363c89c4",
+    "seconds": 38.62741231918335
+  },
+  {
+    "stage": "census_p5_n3_id3",
+    "source_sha256": "ede7c528b4a0d176d183ea1a69c43a0c5c839e787e31fb45b7af724cf6b8925f",
+    "cache_key": "afd1e1c229a0cb1f48a0368bfad48b575004d15c98d8f226d2e8de02d33d2028",
+    "seconds": 2.120711088180542
+  },
+  {
+    "stage": "census_p3_n6_id425",
+    "source_sha256": "debb08d8f181eeb0217dc6ac0f0e7049c06fdc1aa7749a85fb47cd1b44f78feb",
+    "cache_key": "b1be7659a86476b0ce8a081d6b58da5086fea2caa6feee20495b78399fa85779",
+    "seconds": 6.2342119216918945
+  },
+  {
+    "stage": "census_p5_n6_id258",
+    "source_sha256": "2591ca938af3c46804f97f263a0d9c9d9ac0515a40c51391a327c25bffc47a3b",
+    "cache_key": "b75e4c6aa348c7c86aab0985e513adbdedab78a906c629599779c0cff34c7f68",
+    "seconds": 49.04205274581909
+  },
+  {
+    "stage": "census_p5_n6_id276",
+    "source_sha256": "1d0431e93414f392ccd32078b003e32b5bcea16f0775778d2ba9dbaddd33b989",
+    "cache_key": "b853502677d6511539de11a3cc80fc6a01f5b2246a13491bdf6e567e08d38801",
+    "seconds": 2.3936383724212646
+  },
+  {
+    "stage": "census_p5_n6_id92",
+    "source_sha256": "a62c97d2d7cae2f8c083443a54ebcf0724b0acd07a65e32d8394cdebb5bd59bc",
+    "cache_key": "c48038b907b89cd2b8d4afe77edb0940a61890633174cf2ebc9a3d845aef3dc2",
+    "seconds": 22.63222599029541
+  },
+  {
+    "stage": "census_p5_n5_id72",
+    "source_sha256": "5088ea5ebf50fffbe1311f7da7028b9de672f6403fb2eace30ddb6353293da19",
+    "cache_key": "c629cd26eaca0fb1694742a429ec18047bf523edd1d1a8771b8cd9b75e62c73b",
+    "seconds": 16.2294442653656
+  },
+  {
+    "stage": "census_p3_n6_id453",
+    "source_sha256": "db01c617cc1874519e331a4bc5d839680c96642445fbc51449305d65d1303213",
+    "cache_key": "c831062018126b8af998511ba2d137eada9bf652146386e5e39e5b1e30a56f6e",
+    "seconds": 6.240289688110352
+  },
+  {
+    "stage": "census_p3_n5_id37",
+    "source_sha256": "b9134c2b0a1751b7291c056afaba2f48628953cdba8854c6e990828c1bb476b5",
+    "cache_key": "f514cccc4438264d153c248d642f785e29c7f0a5ca2adc1347c8294ac224faf7",
+    "seconds": 2.4155077934265137
+  },
+  {
+    "stage": "census_p5_n6_id124",
+    "source_sha256": "0d1d7ad495c56d2870c4a1894cbcc244613234f12b18375f2b2899c5db5d16a4",
+    "cache_key": "fc1e3ce7069e4795b61e6b6049efb048899b339d31117076881e4a0eaec7f59a",
+    "seconds": 17.01624035835266
+  }
+]

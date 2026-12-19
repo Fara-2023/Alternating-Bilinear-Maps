@@ -1,0 +1,9 @@
+stage,cases,failed,skipped,result,note
+ids,8,0,0,INVENTORY,Inventory only; not an invariant test
+named,16,0,0,PASS,
+orbits,13,0,0,PASS,
+census,24,0,0,PASS_WITH_LIMITATIONS,22 group-side runs; 2 Lie-only rows
+n7,6,0,0,PASS_WITH_LIMITATIONS,9 representatives in 6 rows; group multiplier not computed
+aut_lazard,22,0,2,PASS_WITH_LIMITATIONS,2 skipped
+sampling,180,0,0,PASS,180 samples; 0 violations
+liealgdb,20,0,0,PASS,Supplementary; 20 identifications and invariant comparisons

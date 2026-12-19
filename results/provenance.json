@@ -1,0 +1,183 @@
+{
+  "dataset": "Reference results for the six manuscript tables and supplementary LieAlgDB comparisons",
+  "construction": "Aggregation of recorded computational outputs; not a fresh execution",
+  "environment": {
+    "python": "3.12.12",
+    "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+    "gap": "4.16.1",
+    "packages": {
+      "smallgrp": "1.7.0",
+      "hap": "1.78",
+      "autpgrp": "1.12.0",
+      "polycyclic": "2.18",
+      "liealgdb": "2.3.1"
+    }
+  },
+  "settings": {
+    "MODE": "full",
+    "PRIMES": [
+      3,
+      5
+    ],
+    "CENSUS_N": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "CENSUS_GROUP_SIDE": true,
+    "CENSUS_GROUP_SIDE_SKIP": [
+      [
+        5,
+        6,
+        220
+      ],
+      [
+        5,
+        6,
+        276
+      ]
+    ],
+    "ORBIT_CASES": [
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        5,
+        1
+      ],
+      [
+        5,
+        2,
+        1
+      ],
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        5,
+        3,
+        2
+      ],
+      [
+        5,
+        3,
+        3
+      ],
+      [
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        4,
+        2
+      ]
+    ],
+    "N7_PRIME": 3,
+    "N7_GROUP_MULT": false,
+    "SEED": 1,
+    "SAMPLE_PD": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "SAMPLE_COUNT": 60,
+    "SAMPLE_HAP": 20,
+    "AUT_NPAIRS": 40,
+    "AUT_MAX_ORDER": 15625,
+    "CENSUS_MULT_MAX": 3125,
+    "TIMEOUTS": {
+      "env": 600,
+      "ids": 600,
+      "named": 3600,
+      "orbits": 3600,
+      "n7": 7200,
+      "aut_lazard": 3600,
+      "sampling": 3600,
+      "liealgdb": 1800
+    },
+    "CENSUS_TIMEOUT": 3600
+  },
+  "library_sha256": "8eae76604dee3ec82f504d046f36686f3ef423d6f878118f5961af6da62d8248",
+  "stage_sha256": {
+    "ids": "85794673ea17097ae4fd1e497394f3c9e1acd6397be5fc07cf87f28b7413022d",
+    "named": "6d25a0d5026982ca2508c059b51d387e1bb8389f39755218a6b200fcb7f69b5d",
+    "census": "92c46a05f0e1e26494b8860730cd4ddbb7008e8c689386fed098643fdd49f168",
+    "orbits": "a22f38e3022cdde6c45e88c95d3dcfc55da00833c5a991b03156efcb5aa33e15",
+    "n7": "d2502676620bb506e9ccfc89d2af76b5f1aedefbcd3b0e07f39296fab6dccb62",
+    "aut_lazard": "54a191380e0d04080c141c1803fa292a10d8b16cc362ce489a0a1de21e6bfffe",
+    "sampling": "ca79c82def0de4b6a35472dc8d2302b74193b0718caf9588cc39fea6a8697542",
+    "liealgdb": "ec2018de89873ff3f2ae22ff700a38009ff7d7f216736f7c3a88c0c84c7907de"
+  },
+  "supplementary_execution": {
+    "liealgdb": {
+      "done": true,
+      "rows": 20,
+      "ok": 20,
+      "failed": 0,
+      "na": 0,
+      "seconds": 19.5,
+      "status": "COMPLETE",
+      "sources": [
+        [
+          "liealgdb",
+          "7c799d401e7399a712fd1bd0b7ade1ed1e6a6d23434c6bdb12a7644b8a6a7f6c"
+        ]
+      ]
+    }
+  },
+  "source_integrity": "Executed GAP sources retained byte-for-byte; cache_audit.json records successful job hashes.",
+  "logs": "Local source-directory paths normalized for publication.",
+  "limitations": {
+    "census_lie_only": [
+      "SmallGroup(15625,220)",
+      "SmallGroup(15625,276)"
+    ],
+    "automorphism_exclusions": [
+      "SmallGroup(15625,38)",
+      "SmallGroup(15625,124)"
+    ],
+    "n7": "Nine representatives grouped into six keys; no direct group multiplier calculation."
+  }
+}

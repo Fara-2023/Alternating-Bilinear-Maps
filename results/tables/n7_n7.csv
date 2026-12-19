@@ -1,0 +1,7 @@
+class,reps_in_class,group,group_name,lie_name,lie_brackets,special,capable,dimZ,M_group,wedge_group,tensor_group,J2_group,M_Lie_own,wedge_Lie_own,M_HAP_Lie,wedge_HAP_Lie,capable_HAP_Lie,scope,failures,ok
+1,1,"SmallGroup(2187,9106)",G1 = Phi_4(15) x C_p^2,"L_{5,8} + F^2","[x1,x2]=z1, [x1,x3]=z2",false,true,4,-,15,30,28,13,15,13,15,true,"capable, not special: outside Prop 5.8/5.9",[  ],true
+2,2,"SmallGroup(2187,9107)",G2 = Phi_12(16) = E1 x E1 x C_p^1,"L_{6,22}(1) = H(1)+H(1) + F^1","[x1,x2]=z1, [x4,x5]=z2",false,true,3,-,14,29,27,12,14,12,14,true,"capable, not special: outside Prop 5.8/5.9",[  ],true
+3,2,"SmallGroup(2187,9110)","unnamed: reduced d'=5, m=2 (rank profile [ [ 2, 2 ], [ 4, 6 ] ]) x C_p^0","unnamed: reduced d'=5, m=2 + F^0","[x1,x2]=z1, [x2,x5]=z2, [x3,x4]=z2",true,false,2,-,12,27,25,10,12,10,12,false,Prop 5.9,[  ],true
+4,2,"SmallGroup(2187,9108)",G3 = Phi_13(16) x C_p^1,"L_{6,22}(0) + F^1","[x1,x2]=z1, [x1,x5]=z2, [x2,x4]=z2",false,true,3,-,14,29,27,12,14,12,14,true,"capable, not special: outside Prop 5.8/5.9",[  ],true
+5,1,"SmallGroup(2187,9111)",G5 = T (order p^7),L_1,"[x1,x2]=z1, [x2,x5]=z2, [x3,x4]=z1+z2, [x4,x5]=z2",true,true,2,-,11,26,24,9,11,9,11,true,Prop 5.8(3),[  ],true
+6,1,"SmallGroup(2187,9109)","G4 = Phi_15(16), t=2 x C_p^1","L_{6,22}(t), t=2 + F^1","[x1,x2]=z1, [x1,x4]=z2, [x2,x3]=z2, [x3,x4]=z1",false,true,3,-,14,29,27,12,14,12,14,true,"capable, not special: outside Prop 5.8/5.9",[  ],true

@@ -1,0 +1,13 @@
+
+#I  polymake command not found. Please set POLYMAKE_COMMAND by hand
+#I  HAP warning: Set NEATO_PATH manually if needed.
+#I  HAP warning: Set DOT_PATH manually if needed.
+#I  HAP warning: Set DISPLAY_PATH manually if needed.
+#I  HAP warning: Set ASY_PATH manually if needed.
+ROW|census|p=3|n=6|group=SmallGroup(729,425)|group_name=G1 = Phi_4(15) x C_p^1|lie_name=L_{5,8} + F^1|liealgdb=N6_8|lie_brackets=[x1,x2]=-z1, [x1,x3]=-z2|d=4|m=2|special=false|capable=true|dimZ=3|M_group=9|wedge_group=11|tensor_group=21|J2_group=19|capable_group=true|M_Lie_own=9|wedge_Lie_own=11|M_HAP_Lie=9|wedge_HAP_Lie=11|capable_HAP_Lie=true|scope=capable, not special: outside Prop 5.8/5.9|group_side=true|failures=[  ]|ok=true
+STAGE_COMPLETE
+
+--- stderr ---
+Syntax warning: Unbound global variable in sources/census_p3_n6_id425.g:436
+    if not ForAll(Mg, x -> x = p) then Add(msgs, "M(G) not elementary abelian"); fi;
+                               ^

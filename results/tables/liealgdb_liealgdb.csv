@@ -1,0 +1,21 @@
+p,lie_algebra,dim,expected_LieAlgDB_name,LieAlgDB_identification,identification_matches,M_ours,M_LieAlgDB,wedge_ours,wedge_LieAlgDB,capable_ours,capable_LieAlgDB,invariants_match,ok
+3,H(1) (3-dim Heisenberg) + F^2,5,N5_2,N5_2( GF(3) ),true,7,7,8,8,true,true,true,true
+3,H(1) (3-dim Heisenberg) + F^3,6,N6_2,N6_2( GF(3) ),true,11,11,12,12,true,true,true,true
+3,H(2),5,N5_4,N5_4( GF(3) ),true,5,5,6,6,false,false,true,true
+3,H(2) + F^1,6,N6_4,N6_4( GF(3) ),true,9,9,10,10,false,false,true,true
+3,"L_{5,8}",5,N5_8,N5_8( GF(3) ),true,6,6,8,8,true,true,true,true
+3,"L_{5,8} + F^1",6,N6_8,N6_8( GF(3) ),true,9,9,11,11,true,true,true,true
+3,"L_{6,22}(1) = H(1)+H(1)",6,N6_22(1),"N6_22( GF(3), Z(3)^0 )",true,8,8,10,10,true,true,true,true
+3,"L_{6,22}(0)",6,N6_22(0),"N6_22( GF(3), 0*Z(3) )",true,8,8,10,10,true,true,true,true
+3,"L_{6,22}(t), t=2",6,N6_22(t),"N6_22( GF(3), Z(3) )",true,8,8,10,10,true,true,true,true
+3,"L_{6,26} (free 2-step nilpotent, 3 gens)",6,N6_26,N6_26( GF(3) ),true,8,8,11,11,true,true,true,true
+5,H(1) (3-dim Heisenberg) + F^2,5,N5_2,N5_2( GF(5) ),true,7,7,8,8,true,true,true,true
+5,H(1) (3-dim Heisenberg) + F^3,6,N6_2,N6_2( GF(5) ),true,11,11,12,12,true,true,true,true
+5,H(2),5,N5_4,N5_4( GF(5) ),true,5,5,6,6,false,false,true,true
+5,H(2) + F^1,6,N6_4,N6_4( GF(5) ),true,9,9,10,10,false,false,true,true
+5,"L_{5,8}",5,N5_8,N5_8( GF(5) ),true,6,6,8,8,true,true,true,true
+5,"L_{5,8} + F^1",6,N6_8,N6_8( GF(5) ),true,9,9,11,11,true,true,true,true
+5,"L_{6,22}(1) = H(1)+H(1)",6,N6_22(1),"N6_22( GF(5), Z(5)^0 )",true,8,8,10,10,true,true,true,true
+5,"L_{6,22}(0)",6,N6_22(0),"N6_22( GF(5), 0*Z(5) )",true,8,8,10,10,true,true,true,true
+5,"L_{6,22}(t), t=2",6,N6_22(t),"N6_22( GF(5), Z(5) )",true,8,8,10,10,true,true,true,true
+5,"L_{6,26} (free 2-step nilpotent, 3 gens)",6,N6_26,N6_26( GF(5) ),true,8,8,11,11,true,true,true,true

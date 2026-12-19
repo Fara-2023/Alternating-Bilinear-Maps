@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this computational artifact and the accompanying manuscript when using these results."
+title: "Alternating Bilinear Maps and Algebraic Invariants: Computational Artifact"
+authors:
+  - family-names: Johari
+    given-names: Farangis
+    orcid: "https://orcid.org/0000-0002-2173-0323"
+version: 1.0.0
+type: software

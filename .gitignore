@@ -1,0 +1,11 @@
+Class_two_GAP_cache/
+Class_two_GAP_results*/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+.env
+.DS_Store
+Thumbs.db
+Class_two_GAP_results*.zip
+*.pyc

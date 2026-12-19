@@ -1,0 +1,17 @@
+p,key,group,smallgroup,lie,liealgdb,lie_brackets_paper_table,order,d,m,M_dim,capable,HAP_M,HAP_capable,invariant_keys_agree,isomorphism_test,ok
+3,E1,"E1 = extraspecial p^(1+2), exponent p","SmallGroup(27,3)",H(1) (3-dim Heisenberg),N3_2 (not in LieAlgDB: dim<5),"[x1,x2]=z1",3^3,2,1,2,true,2,true,true,OK,true
+3,E2,"E2 = extraspecial p^(1+4), exponent p","SmallGroup(243,65)",H(2),N5_4,"[x1,x2]=z1, [x3,x4]=z1",3^5,4,1,5,false,5,false,true,OK,true
+3,G1,G1 = Phi_4(15),"SmallGroup(243,37)","L_{5,8}",N5_8,"[x1,x2]=z1, [x1,x3]=z2",3^5,3,2,6,true,6,true,true,OK,true
+3,G2,G2 = Phi_12(16) = E1 x E1,"SmallGroup(729,453)","L_{6,22}(1) = H(1)+H(1)",N6_22(1),"[x1,x2]=z1, [x1,x3]=z2, [x2,x4]=z2, [x3,x4]=z1",3^6,4,2,8,true,8,true,true,OK,true
+3,G3,G3 = Phi_13(16),"SmallGroup(729,440)","L_{6,22}(0)",N6_22(0),"[x1,x2]=z1, [x1,x3]=z2, [x3,x4]=z1",3^6,4,2,8,true,8,true,true,OK,true
+3,G4,"G4 = Phi_15(16), t=2","SmallGroup(729,469)","L_{6,22}(t), t=2",N6_22(t),"[x1,x2]=z1, [x1,x3]=z2, [x2,x4]=-z2, [x3,x4]=z1",3^6,4,2,8,true,8,true,true,OK,true
+3,G5,G5 = T (order p^7),"SmallGroup(2187,9111)",L_1,(dim 7: not in LieAlgDB nilpotent identification),"[x1,x2]=z1, [x1,x5]=z2, [x2,x3]=z2, [x3,x4]=z1",3^7,5,2,9,true,9,true,true,skipped (order > 729),true
+3,F3,free class-2 exp-p group on 3 generators,"SmallGroup(729,122)","L_{6,26} (free 2-step nilpotent, 3 gens)",N6_26,"[x1,x2]=z1, [x1,x3]=z2, [x2,x3]=z3",3^6,3,3,8,true,8,true,true,OK,true
+5,E1,"E1 = extraspecial p^(1+2), exponent p","SmallGroup(125,3)",H(1) (3-dim Heisenberg),N3_2 (not in LieAlgDB: dim<5),"[x1,x2]=z1",5^3,2,1,2,true,2,true,true,OK,true
+5,E2,"E2 = extraspecial p^(1+4), exponent p","SmallGroup(3125,75)",H(2),N5_4,"[x1,x2]=z1, [x3,x4]=z1",5^5,4,1,5,false,5,false,true,skipped (order > 729),true
+5,G1,G1 = Phi_4(15),"SmallGroup(3125,45)","L_{5,8}",N5_8,"[x1,x2]=z1, [x1,x3]=z2",5^5,3,2,6,true,6,true,true,skipped (order > 729),true
+5,G2,G2 = Phi_12(16) = E1 x E1,"SmallGroup(15625,240)","L_{6,22}(1) = H(1)+H(1)",N6_22(1),"[x1,x2]=z1, [x1,x3]=z2, [x2,x4]=z2, [x3,x4]=z1",5^6,4,2,8,true,8,true,true,skipped (order > 729),true
+5,G3,G3 = Phi_13(16),"SmallGroup(15625,258)","L_{6,22}(0)",N6_22(0),"[x1,x2]=z1, [x1,x3]=z2, [x3,x4]=z1",5^6,4,2,8,true,8,true,true,skipped (order > 729),true
+5,G4,"G4 = Phi_15(16), t=2","SmallGroup(15625,276)","L_{6,22}(t), t=2",N6_22(t),"[x1,x2]=z1, [x1,x3]=z2, [x2,x4]=2*z2, [x3,x4]=z1",5^6,4,2,8,true,8,true,true,skipped (order > 729),true
+5,G5,G5 = T (order p^7),"SmallGroup(78125,34051)",L_1,(dim 7: not in LieAlgDB nilpotent identification),"[x1,x2]=z1, [x1,x5]=z2, [x2,x3]=z2, [x3,x4]=z1",5^7,5,2,9,true,9,true,true,skipped (order > 729),true
+5,F3,free class-2 exp-p group on 3 generators,"SmallGroup(15625,220)","L_{6,26} (free 2-step nilpotent, 3 gens)",N6_26,"[x1,x2]=z1, [x1,x3]=z2, [x2,x3]=z3",5^6,3,3,8,true,8,true,true,skipped (order > 729),true

@@ -1,0 +1,16 @@
+n,capable,special,M,wedge,scope,samples,violations,first_example_prime,example_lie_name,example_brackets,ok
+7,true,true,9,11,capable special (Prop 5.8),29,0,3,L_1,"[x1,x2]=-z1, [x1,x3]=-z1+z2, [x1,x4]=z2, [x1,x5]=-z1, [x2,x3]=z1+z2, [x2,x4]=-z1, [x2,x5]=z2, [x3,x4]=z2, [x3,x5]=-z1, [x4,x5]=z2",true
+7,false,true,10,12,non-capable (Prop 5.9),8,0,3,"unnamed: reduced d'=5, m=2 + F^0","[x1,x5]=z1-z2, [x2,x3]=z2, [x3,x4]=z1-z2",true
+7,true,false,13,15,"capable, not special",10,0,3,"L_{5,8} + F^2","[x2,x3]=z1, [x3,x4]=z1, [x3,x5]=-z2",true
+7,true,false,12,14,"capable, not special",13,0,3,"L_{6,22}(1) = H(1)+H(1) + F^1","[x2,x4]=z1, [x2,x5]=-z2, [x3,x4]=-z1",true
+8,false,true,13,15,non-capable (Prop 5.9),32,0,5,"unnamed: reduced d'=6, m=2 + F^0","[x1,x2]=z2, [x1,x3]=z2, [x1,x5]=z1-2*z2, [x1,x6]=z1-2*z2, [x2,x3]=2*z1+z2, [x2,x4]=-z1-2*z2, [x2,x5]=-z1+2*z2, [x2,x6]=-z1-z2, [x3,x4]=-z1-2*z2, [x3,x5]=2*z1-2*z2, [x3,x6]=-z1+z2, [x4,x5]=-2*z1+z2, [x4,x6]=-z2, [x5,x6]=-z1-2*z2",true
+8,false,false,15,17,non-capable (Prop 5.9),11,0,5,"unnamed: reduced d'=5, m=2 + F^1","[x1,x2]=-2*z2, [x1,x5]=2*z1, [x2,x3]=-2*z2, [x2,x6]=z1",true
+8,true,false,14,16,"capable, not special",3,0,5,L_1 + F^1,"[x1,x5]=z1, [x2,x3]=z1+z2, [x2,x6]=-2*z1, [x5,x6]=z2",true
+8,true,false,17,19,"capable, not special",11,0,5,"L_{6,22}(1) = H(1)+H(1) + F^2","[x2,x4]=2*z1, [x5,x6]=z2",true
+8,true,false,18,20,"capable, not special",2,0,5,"L_{5,8} + F^3","[x2,x4]=z1, [x4,x6]=2*z2",true
+8,false,true,15,17,non-capable (Prop 5.9),1,0,5,"unnamed: reduced d'=6, m=2 + F^0","[x1,x4]=-z2, [x1,x6]=-2*z2, [x2,x5]=z2, [x3,x5]=2*z1, [x3,x6]=-z1",true
+9,false,true,19,21,non-capable (Prop 5.9),31,0,3,"unnamed: reduced d'=7, m=2 + F^0","[x1,x2]=z1-z2, [x1,x3]=z1+z2, [x1,x4]=-z1-z2, [x1,x5]=z1, [x1,x6]=z1-z2, [x1,x7]=-z1, [x2,x4]=z1, [x2,x5]=-z2, [x2,x6]=-z1-z2, [x2,x7]=z1-z2, [x3,x4]=-z1-z2, [x3,x5]=z1+z2, [x3,x6]=z1+z2, [x3,x7]=z2, [x4,x5]=-z1+z2, [x4,x6]=-z1+z2, [x5,x6]=z1, [x5,x7]=-z2, [x6,x7]=-z1",true
+9,true,false,23,25,"capable, not special",8,0,3,"L_{6,22}(1) = H(1)+H(1) + F^3","[x2,x5]=z1, [x5,x6]=z1, [x6,x7]=-z2",true
+9,false,false,19,21,non-capable (Prop 5.9),3,0,3,"unnamed: reduced d'=6, m=2 + F^1","[x2,x3]=z2, [x2,x6]=z1, [x2,x7]=-z2, [x3,x5]=z2, [x4,x5]=-z1",true
+9,false,false,21,23,non-capable (Prop 5.9),11,0,3,"unnamed: reduced d'=5, m=2 + F^2","[x1,x4]=z1, [x3,x6]=-z2, [x4,x6]=z1, [x5,x6]=z1",true
+9,true,false,24,26,"capable, not special",7,0,3,"L_{5,8} + F^4","[x1,x7]=-z2, [x2,x7]=z2, [x4,x7]=-z1",true

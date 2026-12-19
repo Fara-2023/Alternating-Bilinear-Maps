@@ -1,0 +1,55 @@
+
+#I  polymake command not found. Please set POLYMAKE_COMMAND by hand
+#I  HAP warning: Set NEATO_PATH manually if needed.
+#I  HAP warning: Set DOT_PATH manually if needed.
+#I  HAP warning: Set DISPLAY_PATH manually if needed.
+#I  HAP warning: Set ASY_PATH manually if needed.
+ROW|orbits|p=3|d=2|m=1|n=3|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(27,3)|ok=true
+ROW|orbits|p=3|d=3|m=1|n=4|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(81,12)|ok=true
+ROW|orbits|p=3|d=3|m=2|n=5|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(243,37)|ok=true
+ROW|orbits|p=3|d=3|m=3|n=6|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(729,122)|ok=true
+ROW|orbits|p=3|d=4|m=1|n=5|orbits=2|smallgrp_classes=2|smallgroups=SmallGroup(243,62); SmallGroup(243,65)|ok=true
+#I  You are calculating `Orbits' with a large set of seeds.
+#I  If you gave a domain and not seeds consider `OrbitsDomain' instead.
+ROW|orbits|p=3|d=4|m=2|n=6|orbits=4|smallgrp_classes=4|smallgroups=SmallGroup(729,425); SmallGroup(729,440); SmallGroup(729,453); SmallGroup(729,469)|ok=true
+#I  You are calculating `Orbits' with a large set of seeds.
+#I  If you gave a domain and not seeds consider `OrbitsDomain' instead.
+ROW|orbits|p=3|d=5|m=1|n=6|orbits=2|smallgrp_classes=2|smallgroups=SmallGroup(729,498); SmallGroup(729,501)|ok=true
+ROW|orbits|p=5|d=2|m=1|n=3|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(125,3)|ok=true
+ROW|orbits|p=5|d=3|m=1|n=4|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(625,12)|ok=true
+ROW|orbits|p=5|d=3|m=2|n=5|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(3125,45)|ok=true
+ROW|orbits|p=5|d=3|m=3|n=6|orbits=1|smallgrp_classes=1|smallgroups=SmallGroup(15625,220)|ok=true
+ROW|orbits|p=5|d=4|m=1|n=5|orbits=2|smallgrp_classes=2|smallgroups=SmallGroup(3125,72); SmallGroup(3125,75)|ok=true
+#I  You are calculating `Orbits' with a large set of seeds.
+#I  If you gave a domain and not seeds consider `OrbitsDomain' instead.
+ROW|orbits|p=5|d=4|m=2|n=6|orbits=4|smallgrp_classes=4|smallgroups=SmallGroup(15625,92); SmallGroup(15625,240); SmallGroup(15625,258); SmallGroup(15625,276)|ok=true
+STAGE_COMPLETE
+
+--- stderr ---
+Syntax warning: Unbound global variable in sources/orbits.g:420
+  ids := List(reps, S -> FindSmallId(MakeGroup(p, d, S), p));
+                                               ^
+Syntax warning: Unbound global variable in sources/orbits.g:420
+  ids := List(reps, S -> FindSmallId(MakeGroup(p, d, S), p));
+                                                  ^
+Syntax warning: Unbound global variable in sources/orbits.g:420
+  ids := List(reps, S -> FindSmallId(MakeGroup(p, d, S), p));
+                                                         ^
+Syntax warning: Unbound global variable in sources/orbits.g:426
+    lib := Filtered(libids, i -> Size(DerivedSubgroup(SmallGroup(p^n, i))) = p^m);
+                                                                 ^
+Syntax warning: Unbound global variable in sources/orbits.g:426
+    lib := Filtered(libids, i -> Size(DerivedSubgroup(SmallGroup(p^n, i))) = p^m);
+                                                                   ^
+Syntax warning: Unbound global variable in sources/orbits.g:426
+    lib := Filtered(libids, i -> Size(DerivedSubgroup(SmallGroup(p^n, i))) = p^m);
+                                                                             ^
+Syntax warning: Unbound global variable in sources/orbits.g:426
+    lib := Filtered(libids, i -> Size(DerivedSubgroup(SmallGroup(p^n, i))) = p^m);
+                                                                               ^
+Syntax warning: Unbound global variable in sources/orbits.g:430
+                   ["smallgroups", JoinStringsWithSeparator(List(Set(got), i -> Concatenation("SmallGroup(", String(p^n), ",", String(i), ")")), "; ")],
+                                                                                                                    ^
+Syntax warning: Unbound global variable in sources/orbits.g:430
+                   ["smallgroups", JoinStringsWithSeparator(List(Set(got), i -> Concatenation("SmallGroup(", String(p^n), ",", String(i), ")")), "; ")],
+                                                                                                                      ^
